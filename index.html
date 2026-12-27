@@ -96,7 +96,7 @@
   <section class="section" id="pricing">
     <div class="wrap">
       <h2>Покупки</h2>
-      <p class="lead">Самое нужное — уже бесплатно. Платные функции покупаются один раз и остаются навсегда: без подписки, сроков и автопродления. Первые 7 дней — бесплатно, карта не нужна.</p>
+      <p class="lead">Самое нужное — уже бесплатно. Платные функции покупаются один раз и остаются навсегда: без подписки, сроков и автопродления. Первые 7 дней — бесплатно, карта не нужна. Нажмите «Подробнее о составе» в карточке — покажем, что именно входит в каждую покупку и что остаётся бесплатным.</p>
 
       <div class="price-grid">
         <div class="price-card best">
@@ -104,7 +104,7 @@
           <div class="price-name">Всё из «Спокойствия» + без рекламы</div>
           <div class="price-val">1690 ₽<span>/навсегда</span></div>
           <ul class="price-list">
-            <li>Все платные функции «Спокойствия»</li>
+            <li>Все платные функции «Спокойствия» и «Музыка для мамы»</li>
             <li>Реклама выключена навсегда</li>
             <li>Одна оплата — доступ бессрочный</li>
           </ul>
@@ -116,6 +116,7 @@
           <ul class="price-list">
             <li>Дневник и настроение, письма и практики</li>
             <li>Баннеры и расширенный альбом</li>
+            <li>Музыка для мамы — 5 спокойных треков</li>
             <li>Одна оплата — доступ бессрочный</li>
           </ul>
         </div>
@@ -124,9 +125,9 @@
           <div class="price-name">Дневник и настроение</div>
           <div class="price-val">590 ₽<span>/навсегда</span></div>
           <ul class="price-list">
-            <li>График настроения и карта 30 дней</li>
-            <li>Дневник недели и разбор</li>
-            <li>Вечерний сброс</li>
+            <li>График за 14 дней, календарь и карта 30 дней</li>
+            <li>Дневник недели и «Что помогает именно вам»</li>
+            <li>«Вечерний сброс» и «3 вопроса приёму»</li>
           </ul>
         </div>
 
@@ -135,8 +136,8 @@
           <div class="price-val">490 ₽<span>/навсегда</span></div>
           <ul class="price-list">
             <li>Письмо себе после родов</li>
-            <li>Расширенные практики и ролики</li>
-            <li>Ролики для одного малыша, двойни и тройни · 3 движения из 4</li>
+            <li>3 расширенные практики, 3 ролика и 3 упражнения</li>
+            <li>6 дополнительных идей гендер-пати</li>
           </ul>
         </div>
 
@@ -144,9 +145,9 @@
           <div class="price-name">Баннеры и альбом</div>
           <div class="price-val">490 ₽<span>/навсегда</span></div>
           <ul class="price-list">
-            <li>Красивые баннеры и рамки для фото</li>
-            <li>Расширенный альбом</li>
-            <li>Печатные форматы</li>
+            <li>Альбом до 30 кадров о малыше и до 24 о маме</li>
+            <li>9 премиальных дизайнов баннеров</li>
+            <li>Больше фото в баннере: 6–8 вместо 3–6</li>
           </ul>
         </div>
 
@@ -261,6 +262,26 @@
     <p class="foot-legal">© 2026 МамаРядом. Справочный ассистент. Не медицинская помощь. При неотложных состояниях — 103 или 112. Оплата через Robokassa.</p>
   </div>
 </footer>
+
+<div id="product-modal" class="modal" role="dialog" aria-modal="true" aria-labelledby="product-modal-title" aria-describedby="product-modal-summary" aria-hidden="true">
+  <div class="product-modal-card" role="document">
+    <div class="product-modal-top">
+      <div>
+        <div class="product-modal-kicker">Разовая покупка</div>
+        <h2 id="product-modal-title"></h2>
+      </div>
+      <button type="button" class="product-modal-close" id="product-modal-close" aria-label="Закрыть описание">×</button>
+    </div>
+    <div class="product-modal-price" id="product-modal-price"></div>
+    <p class="product-modal-summary" id="product-modal-summary"></p>
+    <div id="product-modal-body"></div>
+    <div class="product-modal-actions">
+      <button type="button" class="btn" id="product-modal-ok">Понятно</button>
+    </div>
+    <p class="product-modal-note">Купить можно в приложении «МамаРядом» → «Покупки». Оплата один раз через Robokassa; доступ открывается автоматически и остаётся навсегда. Возврат — при неоткрытии доступа, ошибке или двойной оплате.</p>
+  </div>
+</div>
+<script src="js/products.js" defer></script>
 
 </body>
 </html>

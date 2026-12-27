@@ -125,3 +125,33 @@ h3{font-size:20px;margin:0 0 8px}
   html{scroll-behavior:auto}
   .btn{transition:none}
 }
+
+/* Подробное описание продукта */
+.product-more{margin-top:14px;align-self:flex-start;border:1px solid rgba(86,128,94,.25);background:rgba(122,158,126,.12);color:var(--sage);border-radius:999px;padding:8px 13px;font:inherit;font-size:13px;font-weight:700;cursor:pointer}
+.product-more:hover{background:rgba(122,158,126,.2)}
+.product-more:focus-visible{outline:2.5px solid var(--sage);outline-offset:2px}
+.price-card.best .product-more{background:rgba(255,255,255,.1);border-color:rgba(255,255,255,.25);color:#F2D7A2}
+body.modal-open{overflow:hidden}
+.modal{position:fixed;inset:0;z-index:100;background:rgba(31,52,41,.45);display:none;align-items:center;justify-content:center;padding:20px;-webkit-backdrop-filter:blur(4px);backdrop-filter:blur(4px)}
+.modal.open{display:flex}
+.product-modal-card{max-width:520px;width:100%;max-height:92vh;overflow-y:auto;background:#fbf8f2;border:1px solid var(--line);border-radius:24px;padding:22px 20px;box-shadow:0 30px 70px -30px rgba(24,42,33,.6)}
+.product-modal-top{display:flex;justify-content:space-between;gap:12px;align-items:flex-start}
+.product-modal-kicker{font-size:11px;font-weight:700;letter-spacing:1px;text-transform:uppercase;color:#C99B52}
+.product-modal-top h2{font-family:Georgia,"Times New Roman",serif;font-size:22px;margin:4px 0 0;color:#22302A}
+.product-modal-close{border:0;background:transparent;font:inherit;font-size:26px;line-height:1;color:var(--muted);cursor:pointer;padding:2px 8px;border-radius:10px}
+.product-modal-close:focus-visible{outline:2.5px solid var(--sage);outline-offset:2px}
+.product-modal-price{font-family:Georgia,"Times New Roman",serif;font-size:30px;font-weight:700;color:#22302A;margin:8px 0 6px}
+.product-modal-summary{font-size:14.5px;line-height:1.5;color:var(--muted);margin:0 0 12px}
+.product-detail-group{border:1px solid var(--line);border-radius:16px;background:rgba(255,255,255,.6);padding:12px 14px;margin:10px 0}
+.product-detail-group h3{font-size:14.5px;margin:0 0 8px;color:#22302A}
+.product-detail-list{list-style:none;margin:0;padding:0;display:grid;gap:7px}
+.product-detail-list li{position:relative;padding-left:20px;font-size:13.5px;line-height:1.45;color:var(--muted)}
+.product-detail-list li::before{content:'';position:absolute;left:2px;top:5px;width:8px;height:4px;border-left:2px solid var(--sage);border-bottom:2px solid var(--sage);transform:rotate(-45deg)}
+.product-detail-note{font-size:12.5px;line-height:1.45;color:var(--muted);margin:8px 0 0}
+.product-modal-actions{display:flex;justify-content:flex-end;margin-top:14px}
+.product-modal-note{font-size:12px;line-height:1.45;color:var(--muted);margin:12px 0 0;border-top:1px solid var(--line);padding-top:10px}
+@media (max-width:600px){
+  .modal{padding:14px}
+  .product-modal-card{padding:18px 16px;border-radius:20px}
+  .product-modal-price{font-size:26px}
+}
